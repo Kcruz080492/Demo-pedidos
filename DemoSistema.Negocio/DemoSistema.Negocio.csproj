@@ -1,0 +1,14 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\DemoSistema.Datos\DemoSistema.Datos.csproj" />
+    <ProjectReference Include="..\DemoSistema.Entidades\DemoSistema.Entidades.csproj" />
+  </ItemGroup>
+
+</Project>
