@@ -11,11 +11,15 @@
 
   <ItemGroup>
     <None Remove="Reportes\RptComprobanteVenta.rdlc" />
+    <None Remove="Reportes\RptPedidosPorFecha.rdlc" />
     <None Remove="Reportes\RptProductos.rdlc" />
   </ItemGroup>
 
   <ItemGroup>
     <Content Include="Reportes\RptComprobanteVenta.rdlc">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Reportes\RptPedidosPorFecha.rdlc">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
     <Content Include="Reportes\RptProductos.rdlc">

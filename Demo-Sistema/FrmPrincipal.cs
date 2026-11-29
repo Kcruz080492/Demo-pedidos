@@ -300,5 +300,10 @@ namespace Demo_Sistema
         {
             AbrirFormulario(new FrmComprobanteVenta());
         }
+
+        private void mnuPedidosPorFecha_Click(object sender, EventArgs e)
+        {
+            AbrirFormulario(new FrmConsultaPedidosFechas());
+        }
     }
 }

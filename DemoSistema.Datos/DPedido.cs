@@ -8,6 +8,22 @@ namespace DemoSistema.Datos
 {
     public class DPedido
     {
+        public DataTable ListarPorFecha(DateTime fechaInicio, DateTime fechaFin)
+        {
+            using SqlConnection conexion = Conexion.CrearConexion();
+            using SqlCommand comando = new SqlCommand(
+                "dbo.sp_ListarPedidosPorFecha", conexion);
+            comando.CommandType = CommandType.StoredProcedure;
+            comando.Parameters.Add("@fecha_inicio", SqlDbType.DateTime).Value =
+                fechaInicio.Date;
+            comando.Parameters.Add("@fecha_fin", SqlDbType.DateTime).Value =
+                fechaFin.Date;
+            using SqlDataAdapter adaptador = new SqlDataAdapter(comando);
+            DataTable tabla = new DataTable();
+            adaptador.Fill(tabla);
+            return tabla;
+        }
+
         public DataTable ListarClientes()
         {
             const string sql = @"SELECT idpersona, nombre

@@ -43,6 +43,7 @@
             reportesToolStripMenuItem = new ToolStripMenuItem();
             reporteDeProductosToolStripMenuItem = new ToolStripMenuItem();
             mnuComprobanteVenta = new ToolStripMenuItem();
+            mnuPedidosPorFecha = new ToolStripMenuItem();
             mnuVentanas = new ToolStripMenuItem();
             mnuCascada = new ToolStripMenuItem();
             mnuHorizontal = new ToolStripMenuItem();
@@ -146,7 +147,7 @@
             // 
             // reportesToolStripMenuItem
             // 
-            reportesToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { reporteDeProductosToolStripMenuItem, mnuComprobanteVenta });
+            reportesToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { reporteDeProductosToolStripMenuItem, mnuComprobanteVenta, mnuPedidosPorFecha });
             reportesToolStripMenuItem.Name = "reportesToolStripMenuItem";
             reportesToolStripMenuItem.Size = new Size(82, 24);
             reportesToolStripMenuItem.Text = "Reportes";
@@ -165,6 +166,12 @@
             mnuComprobanteVenta.Text = "Comprobante pedido";
             mnuComprobanteVenta.Click += mnuComprobanteVenta_Click;
             // 
+            // mnuPedidosPorFecha
+            //
+            mnuPedidosPorFecha.Name = "mnuPedidosPorFecha";
+            mnuPedidosPorFecha.Size = new Size(237, 26);
+            mnuPedidosPorFecha.Text = "Pedidos por rango de fechas";
+            mnuPedidosPorFecha.Click += mnuPedidosPorFecha_Click;
             // mnuVentanas
             // 
             mnuVentanas.DropDownItems.AddRange(new ToolStripItem[] { mnuCascada, mnuHorizontal, mnuVertical });
@@ -329,6 +336,7 @@
         private ToolStripMenuItem reportesToolStripMenuItem;
         private ToolStripMenuItem reporteDeProductosToolStripMenuItem;
         private ToolStripMenuItem mnuComprobanteVenta;
+        private ToolStripMenuItem mnuPedidosPorFecha;
         private ToolStripMenuItem ayudaToolStripMenuItem;
         private ToolStripMenuItem mnuAcercaDe;
         private ToolStrip tlsAccesosRapidos;

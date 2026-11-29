@@ -13,6 +13,15 @@ namespace DemoSistema.Negocio
 
         public DataTable ListarClientes() => datos.ListarClientes();
 
+        public DataTable ListarPorFecha(DateTime fechaInicio, DateTime fechaFin)
+        {
+            if (fechaInicio.Date > fechaFin.Date)
+                throw new ArgumentException(
+                    "La fecha inicial no puede ser posterior a la fecha final.");
+
+            return datos.ListarPorFecha(fechaInicio.Date, fechaFin.Date);
+        }
+
         public int Registrar(Pedido pedido)
         {
             if (pedido.IdCliente <= 0 || pedido.IdUsuario <= 0)
